@@ -1,1 +1,2 @@
-Print "Hello, world!"
+a = input("Введите вашу строку:")
+print(f"Вы ввели: {a}")
